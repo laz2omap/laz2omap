@@ -23,7 +23,9 @@ then check in the field and finish in OpenOrienteering Mapper. **[🗺 See where
 No administrator password, nothing else to install. Your maps and settings go in **Documents\Laz2omap**.
 To update, run the newer Setup: your lidar, maps and settings stay.
 
-**Windows only for now.** Want it on Linux or macOS? [Ask for it here](https://github.com/laz2omap/laz2omap/issues/new?template=1-idea.yml&title=Linux%20%2F%20macOS%20version&labels=enhancement,platform): requests decide what comes next.
+**Linux: test version.** A Linux test version is out (Ubuntu, Fedora and friends, x86_64): [download it here](https://github.com/laz2omap/laz2omap/releases?q=linux-test&expanded=true), try it, then tell us how it went with the *Platform test* form (Laz2omap's **4 - More > Test report** fills it in for you).
+
+**macOS:** not yet. Want it? [Ask for it here](https://github.com/laz2omap/laz2omap/issues/new?template=1-idea.yml&title=macOS%20version&labels=enhancement,platform): requests decide what comes next.
 
 The guides (English cheat sheet and French *pense-bête*) are on the same release page, and in the Start menu once
 Laz2omap is installed.
@@ -42,7 +44,9 @@ Laz2omap is installed.
 Pas de mot de passe administrateur, rien d'autre à installer. Vos cartes et réglages vont dans **Documents\Laz2omap**.
 Pour mettre à jour, lancez le Setup plus récent : votre lidar, vos cartes et vos réglages restent.
 
-**Windows seulement pour l'instant.** Vous le voulez sur Linux ou macOS ? [Demandez-le ici](https://github.com/laz2omap/laz2omap/issues/new?template=1-idea.yml&title=Linux%20%2F%20macOS%20version&labels=enhancement,platform) : les demandes décident de la suite.
+**Linux : version de test.** Une version de test pour Linux est sortie (Ubuntu, Fedora et cie, x86_64) : [téléchargez-la ici](https://github.com/laz2omap/laz2omap/releases?q=linux-test&expanded=true), essayez-la, puis dites-nous comment ça s'est passé avec le formulaire *Test de plateforme* (le **4 - Plus > Rapport de test** de Laz2omap le remplit pour vous).
+
+**macOS :** pas encore. Vous le voulez ? [Demandez-le ici](https://github.com/laz2omap/laz2omap/issues/new?template=1-idea.yml&title=macOS%20version&labels=enhancement,platform) : les demandes décident de la suite.
 
 ## Ideas or problems? / Des idées ou un problème ?
 

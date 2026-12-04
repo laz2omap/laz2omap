@@ -1,0 +1,36 @@
+name: "🐧 Platform test / Test de plateforme"
+description: "You tried Laz2omap on Linux (or another new system): tell us what worked. / Vous avez essayé Laz2omap sous Linux (ou un autre système) : dites-nous ce qui a marché."
+title: "Platform test: "
+labels: ["platform"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing! Write in English or French. **This page is public:** read the report before posting, and remove any project or map name you'd rather keep private.
+        Merci de tester ! En anglais ou en français. **Cette page est publique :** relisez le rapport avant de l'envoyer et retirez les noms de projets ou de cartes que vous préférez garder privés.
+
+        In Laz2omap: **4 - More > Test report**, mark what worked, then **Copy the test report** and paste it below.
+        Dans Laz2omap : **4 - Plus > Rapport de test**, notez ce qui a marché, puis **Copier le rapport de test** et collez-le ci-dessous.
+  - type: textarea
+    id: report
+    attributes:
+      label: "Test report / Rapport de test"
+      description: "Pasted from 4 - More. If Laz2omap didn't start, paste the last lines of its terminal window (Linux: also ~/.local/share/Laz2omap/last_start.log). / Collé depuis 4 - Plus. Si Laz2omap n'a pas démarré, collez les dernières lignes de sa fenêtre de terminal (Linux : aussi ~/.local/share/Laz2omap/last_start.log)."
+      render: text
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: "How did the install go? / Comment s'est passée l'installation ?"
+      options:
+        - "Easy / Facile"
+        - "Worked, with some trouble / A marché, avec un peu de mal"
+        - "Didn't work / N'a pas marché"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: "Anything else? (optional) / Autre chose ? (facultatif)"
+      description: "What was confusing, what you'd change, screenshots. / Ce qui était déroutant, ce que vous changeriez, captures d'écran."
